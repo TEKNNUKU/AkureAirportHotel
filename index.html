@@ -140,16 +140,16 @@ footer{padding:30px 0 60px;text-align:center;font-size:13px;color:var(--mut)}
   <p class="ph">Taking a screenshot works. For print files, ask for a high-resolution export.</p>
 </div></section>
 
-<footer><div class="wrap">Concept by TEKNNUKU Studio for Akure Airport Hotel.<br>Prototype: no live availability. Enquiries go to WhatsApp.</div></footer>
+<footer><div class="wrap"> Akure Airport Hotel.<br>. Enquiries go to WhatsApp.</div></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 /* ===== EDIT THESE ===== */
 var CFG={
-  whatsapp:"234XXXXXXXXXX", /* hotel number, country code, no + */
-  facebook:"https://www.facebook.com/", instagram:"https://www.instagram.com/",
-  tiktok:"https://www.tiktok.com/", website:"https://www.google.com/search?q=Akure+Airport+Hotel",
-  map:"https://www.google.com/maps/search/Akure+Airport+Hotel"
+  whatsapp:"+2349011118393", /* hotel number, country code, no + */
+  facebook:"https://www.facebook.com/", instagram:"https://instagram.com/akure.airport.hotel",
+  tiktok:"https://www.tiktok.com/", website:"https://akureairporthotel.com",
+  map:"https://maps.app.goo.gl/jRFC3DsgatwmwQeS8"
 };
 /* ======================= */
 var HOOKS=["Landing in Akure? Your bed is waiting.","Your next favourite place in Akure is one scan away.","Planning a celebration? Start here.","Business trip? Skip the stress.","Wait until you see what’s next to the runway.","One scan. One message. Your room."];
@@ -186,7 +186,7 @@ $("#f").onsubmit=function(e){e.preventDefault();
   var m="Hello Akure Airport Hotel, I’d like to check availability.\nName: "+$("#nm").value+"\nCheck-in: "+$("#ci").value+"\nCheck-out: "+$("#co").value+"\nGuests: "+$("#g").value+"\nRoom: "+$("#rt").value+"\n(Sent from the QR experience)";
   tone(660,0,.4);window.open("https://wa.me/"+CFG.whatsapp+"?text="+encodeURIComponent(m),"_blank")};
 /* social */
-[["Facebook","See today’s offers",CFG.facebook],["Instagram","Rooms, food and moments",CFG.instagram],["TikTok","Short clips from the hotel",CFG.tiktok],["Hotel website","Full details",CFG.website],["Get directions","Open in Maps",CFG.map],["Chat on WhatsApp","Ask us anything","https://wa.me/"+CFG.whatsapp]].forEach(function(s){
+[["Facebook","See today’s offers",CFG.facebook],["Instagram","Rooms, food and moments",CFG.instagram],["Hotel website","Full details",CFG.website],["Get directions","Open in Maps",CFG.map],["Chat on WhatsApp","Ask us anything","https://wa.me/"+CFG.whatsapp]].forEach(function(s){
   var a=document.createElement("a");a.href=s[2];a.target="_blank";a.rel="noopener";a.innerHTML=s[0]+"<span>"+s[1]+"</span>";$("#soc").appendChild(a)});
 /* QR of this page's own link */
 try{new QRCode($("#qr"),{text:location.href.split("#")[0],width:180,height:180,correctLevel:QRCode.CorrectLevel.M})}catch(e){$("#qr").textContent="QR unavailable"}
